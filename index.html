@@ -1,155 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BenDoogue // Portfolio 1 (Retro Index)</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ben Doogue — Computer &amp; Cognitive Science, Wellington</title>
+  <meta name="description" content="Ben Doogue is a Computer and Cognitive Science student at Te Herenga Waka (Victoria University of Wellington), building interactive projects and visual explorations.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Ben Doogue">
+  <meta property="og:description" content="Computer and Cognitive Science student in Wellington. Interactive projects, visual explorations, human–AI interaction.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141413'/%3E%3Cpath d='M9 23L21 9' stroke='%23efede6' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='23' cy='7' r='2.5' fill='%23e0390f'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/geistmono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-  <div class="desktop">
-    <!-- Main Retro Window -->
-    <div class="window main-window">
-      <!-- Title Bar -->
-      <div class="title-bar">
-        <div class="title-bar-text">
-          <span class="win-icon" aria-hidden="true">&#9635;</span>
-          C:\USERS\BENDOOGUE\PORTFOLIO_1.HTM — Netscape / Retro Index
-        </div>
-        <div class="title-bar-controls" aria-hidden="true">
-          <span class="ctrl-btn">_</span>
-          <span class="ctrl-btn">&#9633;</span>
-          <span class="ctrl-btn">X</span>
-        </div>
-      </div>
+  <a class="skip" href="#about">Skip to about</a>
 
-      <!-- Classic Menu Bar -->
-      <div class="menu-bar">
-        <a href="#about"><u>A</u>bout</a>
-        <a href="#projects"><u>P</u>rojects</a>
-        <a href="#contact"><u>C</u>ontact</a>
-        <a href="https://github.com/BenDoogue" target="_blank" rel="noopener noreferrer"><u>G</u>itHub</a>
-      </div>
+  <header class="bar">
+    <a class="mark" href="#top" aria-label="Ben Doogue, back to top">BD<span aria-hidden="true"></span></a>
+    <nav aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="clock mono" aria-label="Local time in Wellington">
+      <span class="dot" aria-hidden="true"></span>Wellington <time id="clock" datetime="">NZ</time>
+    </p>
+  </header>
 
-      <!-- Address / Marquee Strip -->
-      <div class="address-bar">
-        <span class="addr-label">Location:</span>
-        <span class="addr-box" id="location-url">https://bendoogue.github.io/portfolio-1/</span>
-      </div>
-
-      <div class="marquee-strip">
-        <div class="marquee-text" id="marquee-status">
-          *** WELCOME TO BENDOOGUE'S PROJECT INDEX *** STUDYDESK &amp; DOORLIST NOW LIVE *** HUMAN-AI INTERACTION &amp; COGNITIVE SCIENCE ***
+  <main id="top">
+    <section class="hero" aria-labelledby="name">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <p class="mono kicker">Computer &amp; Cognitive Science<br>Te Herenga Waka — Victoria University of Wellington</p>
+        <h1 id="name"><span class="l1">Ben</span><span class="l2">Doogue</span></h1>
+        <div class="hero-foot">
+          <p class="soon mono"><a href="https://github.com/BenDoogue" target="_blank" rel="noopener">New work coming soon<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a></p>
+          <p class="lede">Learning to build interactive things and visual explorations&nbsp;— and curious what the future of <em>human–AI interaction</em> will feel like.</p>
         </div>
       </div>
+      <p class="hint mono" aria-hidden="true">Move your cursor — the field pays attention</p>
+    </section>
 
-      <!-- Window Content -->
-      <div class="window-body">
-        <!-- Header Banner -->
-        <header class="hero-box">
-          <div class="hero-left">
-            <pre class="ascii-logo" aria-hidden="true">
- ____  _____ _   _ ____   ___   ___   ____ _   _ _____
-| __ )| ____| \ | |  _ \ / _ \ / _ \ / ___| | | | ____|
-|  _ \|  _| |  \| | | | | | | | | | | |  _| | | |  _|
-| |_) | |___| |\  | |_| | |_| | |_| | |_| | |_| | |___
-|____/|_____|_| \_|____/ \___/ \___/ \____|\___/|_____|</pre>
-            <h1 id="profile-name">Ben Doogue</h1>
-            <p class="tagline" id="profile-tagline"></p>
-          </div>
-          <div class="hero-right">
-            <div class="status-card">
-              <div class="status-row"><span class="led"></span> <strong id="profile-status">ONLINE</strong></div>
-              <div class="status-meta">Handle: <code id="profile-handle">@BenDoogue</code></div>
-              <div class="status-meta">Base: <span id="profile-location">Wellington, NZ</span></div>
-              <div class="status-meta">Projects: <span id="project-count">0</span> indexed</div>
-            </div>
-          </div>
-        </header>
-
-        <!-- Quick Links Bar -->
-        <nav class="quick-links" aria-label="Featured Project Links">
-          <span class="ql-label">QUICK LAUNCH &gt;</span>
-          <a class="retro-btn" href="https://bendoogue.github.io/StudyDesk/" target="_blank" rel="noopener noreferrer">&#128196; StudyDesk (Live)</a>
-          <a class="retro-btn" href="https://bendoogue.github.io/DoorList/" target="_blank" rel="noopener noreferrer">&#128203; DoorList (Live)</a>
-          <a class="retro-btn" href="https://github.com/BenDoogue" target="_blank" rel="noopener noreferrer">&#128187; GitHub Profile</a>
-        </nav>
-
-        <!-- Two Column Grid: About + Sidebar -->
-        <div class="layout-grid">
-          <section id="about" class="panel">
-            <div class="panel-header">README.MD — ABOUT ME</div>
-            <div class="panel-body" id="about-content">
-              <!-- Populated by app.js -->
-            </div>
-          </section>
-
-          <aside class="panel">
-            <div class="panel-header">SYSTEM.INI — INTERESTS</div>
-            <div class="panel-body">
-              <ul class="retro-list" id="interests-list">
-                <!-- Populated by app.js -->
-              </ul>
-              <hr class="retro-hr" />
-              <div class="note-box">
-                <strong>HOW TO EDIT:</strong><br />
-                Add new projects in <code>projects.js</code> — no build tools needed.
-              </div>
-            </div>
-          </aside>
+    <section id="about" class="section" aria-labelledby="about-h">
+      <div class="label mono"><span>01</span><h2 id="about-h">About</h2></div>
+      <div class="about">
+        <div class="prose reveal">
+          <p class="big">I’m a third-year Computer and Cognitive Science student at Te Herenga Waka — Victoria University of Wellington.</p>
+          <p>I only started programming properly in 2025. I know some Java and have trained small machine learning models in Python.</p>
+          <p>My goal is to build user-interactive projects and visual explorations, so I can make the things I enjoy. Part of my degree is focused on AI, and I’m interested in what human–AI interaction will look like next. My dream career is probably in HCI, working out new ways for humans and AI to communicate.</p>
         </div>
-
-        <!-- Projects Directory -->
-        <section id="projects" class="panel projects-panel">
-          <div class="panel-header projects-header">
-            <span>C:\PROJECTS\INDEX — ALL PROJECTS</span>
-            <div class="filter-bar" role="group" aria-label="Filter projects">
-              <button class="filter-btn active" data-filter="all">ALL</button>
-              <button class="filter-btn" data-filter="page">LIVE PAGES</button>
-              <button class="filter-btn" data-filter="repo">REPOS</button>
-            </div>
-          </div>
-          <div class="panel-body">
-            <div id="projects-container" class="projects-grid">
-              <!-- Populated by app.js -->
-            </div>
-          </div>
-        </section>
-
-        <!-- Contact & Retro Badges -->
-        <section id="contact" class="panel">
-          <div class="panel-header">MAILTO // CONTACT &amp; LINKS</div>
-          <div class="panel-body contact-body">
-            <div>
-              <p>
-                <strong>Email:</strong>
-                <a id="contact-email" href="mailto:b.d.doogue@gmail.com">b.d.doogue@gmail.com</a>
-              </p>
-              <p>
-                <strong>GitHub:</strong>
-                <a id="contact-github" href="https://github.com/BenDoogue" target="_blank" rel="noopener noreferrer">https://github.com/BenDoogue</a>
-              </p>
-            </div>
-            <div class="badges-row" aria-label="Retro web badges">
-              <span class="badge badge-html">HTML5 // PURE</span>
-              <span class="badge badge-css">NO BUILD STEP</span>
-              <span class="badge badge-gh">GITHUB PAGES</span>
-              <span class="badge badge-hci">HCI &amp; AI</span>
-            </div>
-          </div>
-        </section>
+        <dl class="facts mono reveal">
+          <div><dt>Studying</dt><dd>Computer &amp; Cognitive Science, year 3</dd></div>
+          <div><dt>Based</dt><dd>Wellington, New Zealand</dd></div>
+          <div><dt>Interests</dt><dd>Human–AI interaction<br>Cognitive science<br>Interactive web tools<br>Machine learning</dd></div>
+          <div><dt>Languages</dt><dd>JavaScript · HTML · CSS<br>Python · Java</dd></div>
+        </dl>
       </div>
+    </section>
 
-      <!-- Status Bar -->
-      <footer class="status-bar">
-        <div class="status-cell">Document: Done</div>
-        <div class="status-cell">Portfolio 1 // Legacy Web Edition</div>
-        <div class="status-cell status-clock" id="retro-clock">--:--:--</div>
-      </footer>
-    </div>
-  </div>
+    <section id="contact" class="section" aria-labelledby="contact-h">
+      <div class="label mono"><span>02</span><h2 id="contact-h">Contact</h2></div>
+      <div class="contact reveal">
+        <a class="mail" href="mailto:b.d.doogue@gmail.com">b.d.doogue@gmail.com</a>
+        <ul class="mono">
+          <li><a href="https://github.com/BenDoogue" target="_blank" rel="noopener">GitHub — @BenDoogue</a></li>
+          <li class="todo" title="Placeholder: add a CV link or PDF when ready"><span>CV — link to add</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
-  <script src="projects.js"></script>
-  <script src="app.js"></script>
+  <footer class="foot mono">
+    <span>© 2026 Ben Doogue</span>
+    <span>Wellington, NZ</span>
+    <span>Hand-written HTML, CSS and a little JS</span>
+  </footer>
+
+  <script src="main.js" defer></script>
 </body>
 </html>
